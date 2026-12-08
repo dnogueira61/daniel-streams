@@ -23,7 +23,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://shoewiki.click/3zhczzbl-9086",
+    "backupStreamUrl": "https://munksonuss.sbs/3zhczzbl-9086",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=49075"
   },
   {
@@ -32,7 +32,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://shoewiki.click/pw0y0gzx-7614",
+    "backupStreamUrl": "https://munksonuss.sbs/pw0y0gzx-7614",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=49076"
   },
   {
@@ -50,7 +50,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://shoewiki.click/boc7cv4y-6161",
+    "backupStreamUrl": "https://munksonuss.sbs/boc7cv4y-6161",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=49078"
   },
   {
@@ -68,7 +68,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://shoewiki.click/oqq5c86g-7521",
+    "backupStreamUrl": "https://munksonuss.sbs/oqq5c86g-7521",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=43633"
   },
   {
@@ -77,7 +77,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://shoewiki.click/6dw9r22a-7192",
+    "backupStreamUrl": "https://munksonuss.sbs/6dw9r22a-7192",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=43634"
   },
   {
@@ -86,7 +86,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://shoewiki.click/dbo09jwh-5404",
+    "backupStreamUrl": "https://munksonuss.sbs/dbo09jwh-5404",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=43635"
   },
   {
@@ -95,7 +95,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://shoewiki.click/t218wwwk-3361",
+    "backupStreamUrl": "https://munksonuss.sbs/t218wwwk-3361",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=43636"
   },
   {
@@ -104,7 +104,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://shoewiki.click/twg31g84-6394",
+    "backupStreamUrl": "https://munksonuss.sbs/twg31g84-6394",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=43631"
   },
   {
@@ -132,7 +132,7 @@
     "category": "Generalistas",
     "isPt": true,
     "backupStreamUrl": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/CNN_Portugal.m3u8",
-    "backupStreamUrl2": "https://video-auth1.iol.pt/live_cnn/live_cnn/edge_servers/cnn-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvOC8yMDI2IDEyOjE4OjEyIEFNJmhhc2hfdmFsdWU9bHFyK0E2emMyV0V5SkpFNU5rSEFNZz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTk0YmQ3YmVlLWNlNGEtNGJiNi05MmYyLTA5NjA0NGU5Mzg5OQ=="
+    "backupStreamUrl2": "https://video-auth1.iol.pt/live_cnn/live_cnn/edge_servers/cnn-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvOC8yMDI2IDQ6ODoyNCBQTSZoYXNoX3ZhbHVlPWN0aDZuaFpKdlRBOXhjZjJnTnpsb0E9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD03NjQ3NmYwMS1iMDczLTQyOTgtYjg5MS1iZDRhYjUyNDYwOTI="
   },
   {
     "id": "porto-canal-pt",
@@ -195,7 +195,7 @@
     "category": "Generalistas",
     "isPt": true,
     "backupStreamUrl": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI.m3u8",
-    "backupStreamUrl2": "https://video-auth5.iol.pt/live_tvi/live_tvi/edge_servers/tvi-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvOC8yMDI2IDEyOjE4OjEyIEFNJmhhc2hfdmFsdWU9bHFyK0E2emMyV0V5SkpFNU5rSEFNZz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTk0YmQ3YmVlLWNlNGEtNGJiNi05MmYyLTA5NjA0NGU5Mzg5OQ=="
+    "backupStreamUrl2": "https://video-auth5.iol.pt/live_tvi/live_tvi/edge_servers/tvi-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvOC8yMDI2IDQ6ODoyNCBQTSZoYXNoX3ZhbHVlPWN0aDZuaFpKdlRBOXhjZjJnTnpsb0E9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD03NjQ3NmYwMS1iMDczLTQyOTgtYjg5MS1iZDRhYjUyNDYwOTI="
   },
   {
     "id": "717",
@@ -207,15 +207,6 @@
     "backupStreamUrl2": null
   },
   {
-    "id": "syfy-pt",
-    "name": "Syfy",
-    "country": "PT",
-    "category": "Filmes & Séries",
-    "isPt": true,
-    "backupStreamUrl": "https://shoewiki.click/eymmdvm3-8294",
-    "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=33092"
-  },
-  {
     "id": "artv-pt",
     "name": "ARTV",
     "country": "PT",
@@ -224,6 +215,16 @@
     "backupStreamUrl": "https://playout175.livextend.cloud/livenlin4/_definst_/2liveartvpub2/playlist.m3u8",
     "backupStreamUrl2": null,
     "originalCategory": "Generalistas"
+  },
+  {
+    "id": "syfy-pt",
+    "name": "Syfy",
+    "country": "PT",
+    "category": "Em Manutenção",
+    "isPt": true,
+    "backupStreamUrl": "https://munksonuss.sbs/eymmdvm3-8294",
+    "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=33092",
+    "originalCategory": "Filmes & Séries"
   },
   {
     "id": "abola-pt",
@@ -579,7 +580,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/yebuybr2-6867",
+    "backupStreamUrl": "https://munksonuss.sbs/yebuybr2-6867",
     "backupStreamUrl2": null
   },
   {
@@ -588,7 +589,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/ywroxe20-1715",
+    "backupStreamUrl": "https://munksonuss.sbs/ywroxe20-1715",
     "backupStreamUrl2": null
   },
   {
@@ -921,7 +922,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/riwrf6tw-8417",
+    "backupStreamUrl": "https://munksonuss.sbs/riwrf6tw-8417",
     "backupStreamUrl2": null
   },
   {
@@ -1218,7 +1219,7 @@
     "country": "FR",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/jr4cynbo-9272",
+    "backupStreamUrl": "https://munksonuss.sbs/jr4cynbo-9272",
     "backupStreamUrl2": null
   },
   {
@@ -1245,7 +1246,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/b3sfc94n-2399",
+    "backupStreamUrl": "https://munksonuss.sbs/b3sfc94n-2399",
     "backupStreamUrl2": null
   },
   {
@@ -1353,7 +1354,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/vu4x7su7-8393",
+    "backupStreamUrl": "https://munksonuss.sbs/vu4x7su7-8393",
     "backupStreamUrl2": null
   },
   {
@@ -1551,7 +1552,7 @@
     "country": "DE",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/3dk8rxui-6212",
+    "backupStreamUrl": "https://munksonuss.sbs/3dk8rxui-6212",
     "backupStreamUrl2": null
   },
   {
@@ -1560,7 +1561,7 @@
     "country": "ES",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/sq26inyf-2660",
+    "backupStreamUrl": "https://munksonuss.sbs/sq26inyf-2660",
     "backupStreamUrl2": null
   },
   {
@@ -1569,7 +1570,7 @@
     "country": "DE",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/tnifspj6-852",
+    "backupStreamUrl": "https://munksonuss.sbs/tnifspj6-852",
     "backupStreamUrl2": null
   },
   {
@@ -1578,7 +1579,7 @@
     "country": "ES",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/0o3vlabk-4088",
+    "backupStreamUrl": "https://munksonuss.sbs/0o3vlabk-4088",
     "backupStreamUrl2": null
   },
   {
@@ -1614,7 +1615,7 @@
     "country": "ES",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/fw2jrum9-448",
+    "backupStreamUrl": "https://munksonuss.sbs/fw2jrum9-448",
     "backupStreamUrl2": null
   },
   {
@@ -1623,7 +1624,7 @@
     "country": "ES",
     "category": "Spain",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/fw2jrum9-448",
+    "backupStreamUrl": "https://munksonuss.sbs/fw2jrum9-448",
     "backupStreamUrl2": null
   },
   {
@@ -1776,7 +1777,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/5hibihrx-459",
+    "backupStreamUrl": "https://munksonuss.sbs/5hibihrx-459",
     "backupStreamUrl2": null
   },
   {
@@ -1785,7 +1786,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/yzfyc1yw-8273",
+    "backupStreamUrl": "https://munksonuss.sbs/yzfyc1yw-8273",
     "backupStreamUrl2": null
   },
   {
@@ -1812,7 +1813,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/x5g9w1kl-7694",
+    "backupStreamUrl": "https://munksonuss.sbs/x5g9w1kl-7694",
     "backupStreamUrl2": null
   },
   {
@@ -1830,7 +1831,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/6czz80kp-1933",
+    "backupStreamUrl": "https://munksonuss.sbs/6czz80kp-1933",
     "backupStreamUrl2": null
   },
   {
@@ -1929,7 +1930,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/6trsant7-1421",
+    "backupStreamUrl": "https://munksonuss.sbs/6trsant7-1421",
     "backupStreamUrl2": null
   },
   {
@@ -1965,7 +1966,7 @@
     "country": "US",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/o9bl8cai-7223",
+    "backupStreamUrl": "https://munksonuss.sbs/o9bl8cai-7223",
     "backupStreamUrl2": null
   },
   {
@@ -1992,7 +1993,7 @@
     "country": "US",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/33jhpzfr-936",
+    "backupStreamUrl": "https://munksonuss.sbs/33jhpzfr-936",
     "backupStreamUrl2": null
   },
   {
@@ -2028,7 +2029,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/mftslez4-3364",
+    "backupStreamUrl": "https://munksonuss.sbs/mftslez4-3364",
     "backupStreamUrl2": null
   },
   {
@@ -2514,7 +2515,7 @@
     "country": "US",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/f4ijr4sl-187",
+    "backupStreamUrl": "https://munksonuss.sbs/f4ijr4sl-187",
     "backupStreamUrl2": null
   },
   {
@@ -2532,7 +2533,7 @@
     "country": "US",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/p5562bwm-3285",
+    "backupStreamUrl": "https://munksonuss.sbs/p5562bwm-3285",
     "backupStreamUrl2": null
   },
   {
@@ -2568,7 +2569,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/cex5ctvv-7743",
+    "backupStreamUrl": "https://munksonuss.sbs/cex5ctvv-7743",
     "backupStreamUrl2": null
   },
   {
@@ -2730,7 +2731,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/okj3w6e7-7294",
+    "backupStreamUrl": "https://munksonuss.sbs/okj3w6e7-7294",
     "backupStreamUrl2": null
   },
   {
@@ -3270,7 +3271,7 @@
     "country": "ES",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/gzli3jta-570",
+    "backupStreamUrl": "https://munksonuss.sbs/gzli3jta-570",
     "backupStreamUrl2": null
   },
   {
@@ -3288,7 +3289,7 @@
     "country": "ES",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/vowrwhdn-2491",
+    "backupStreamUrl": "https://munksonuss.sbs/vowrwhdn-2491",
     "backupStreamUrl2": null
   },
   {
@@ -3297,7 +3298,7 @@
     "country": "ES",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/b6a3cjbx-9022",
+    "backupStreamUrl": "https://munksonuss.sbs/b6a3cjbx-9022",
     "backupStreamUrl2": null
   },
   {
@@ -3333,7 +3334,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/soipf80d-8441",
+    "backupStreamUrl": "https://munksonuss.sbs/soipf80d-8441",
     "backupStreamUrl2": null
   },
   {
@@ -3360,7 +3361,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/03uxmg2p-8674",
+    "backupStreamUrl": "https://munksonuss.sbs/03uxmg2p-8674",
     "backupStreamUrl2": null
   },
   {
@@ -3423,7 +3424,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/a40czx8e-4022",
+    "backupStreamUrl": "https://munksonuss.sbs/a40czx8e-4022",
     "backupStreamUrl2": null
   },
   {
@@ -3504,7 +3505,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/yrqvb007-1124",
+    "backupStreamUrl": "https://munksonuss.sbs/yrqvb007-1124",
     "backupStreamUrl2": null
   },
   {
@@ -4575,7 +4576,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/8num3afh-8204",
+    "backupStreamUrl": "https://munksonuss.sbs/8num3afh-8204",
     "backupStreamUrl2": null
   },
   {
@@ -4584,7 +4585,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/sl9un97j-4474",
+    "backupStreamUrl": "https://munksonuss.sbs/sl9un97j-4474",
     "backupStreamUrl2": null
   },
   {
@@ -4602,7 +4603,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/ldfbs8gf-7885",
+    "backupStreamUrl": "https://munksonuss.sbs/ldfbs8gf-7885",
     "backupStreamUrl2": null
   },
   {
@@ -4611,7 +4612,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/h0ryosf9-1736",
+    "backupStreamUrl": "https://munksonuss.sbs/h0ryosf9-1736",
     "backupStreamUrl2": null
   },
   {
@@ -4620,7 +4621,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/32f9u4no-5828",
+    "backupStreamUrl": "https://munksonuss.sbs/32f9u4no-5828",
     "backupStreamUrl2": null
   },
   {
@@ -4629,7 +4630,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/wghuk9nx-1967",
+    "backupStreamUrl": "https://munksonuss.sbs/wghuk9nx-1967",
     "backupStreamUrl2": null
   },
   {
@@ -4638,7 +4639,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/dohvga1l-2284",
+    "backupStreamUrl": "https://munksonuss.sbs/dohvga1l-2284",
     "backupStreamUrl2": null
   },
   {
@@ -4647,7 +4648,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/z6r4qhiz-9938",
+    "backupStreamUrl": "https://munksonuss.sbs/z6r4qhiz-9938",
     "backupStreamUrl2": null
   },
   {
@@ -4656,7 +4657,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/kb1ngcei-9972",
+    "backupStreamUrl": "https://munksonuss.sbs/kb1ngcei-9972",
     "backupStreamUrl2": null
   },
   {
@@ -4692,7 +4693,7 @@
     "country": "IT",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/1k3ckb2m-8796",
+    "backupStreamUrl": "https://munksonuss.sbs/1k3ckb2m-8796",
     "backupStreamUrl2": null
   },
   {
@@ -4701,7 +4702,7 @@
     "country": "IT",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/f596f98r-6977",
+    "backupStreamUrl": "https://munksonuss.sbs/f596f98r-6977",
     "backupStreamUrl2": null
   },
   {
@@ -4710,7 +4711,7 @@
     "country": "IT",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/pqd6qx47-8073",
+    "backupStreamUrl": "https://munksonuss.sbs/pqd6qx47-8073",
     "backupStreamUrl2": null
   },
   {
@@ -4737,7 +4738,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/b6ca3188-8449",
+    "backupStreamUrl": "https://munksonuss.sbs/b6ca3188-8449",
     "backupStreamUrl2": null
   },
   {
@@ -4764,7 +4765,7 @@
     "country": "IT",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/pqd6qx47-8073",
+    "backupStreamUrl": "https://munksonuss.sbs/pqd6qx47-8073",
     "backupStreamUrl2": null
   },
   {
@@ -4773,7 +4774,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/3ym6q5iy-878",
+    "backupStreamUrl": "https://munksonuss.sbs/3ym6q5iy-878",
     "backupStreamUrl2": null
   },
   {
@@ -4791,7 +4792,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/qfx4038p-95",
+    "backupStreamUrl": "https://munksonuss.sbs/qfx4038p-95",
     "backupStreamUrl2": null
   },
   {
@@ -4800,7 +4801,7 @@
     "country": "DE",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/f596f98r-6977",
+    "backupStreamUrl": "https://munksonuss.sbs/f596f98r-6977",
     "backupStreamUrl2": null
   },
   {
@@ -4809,7 +4810,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/f596f98r-6977",
+    "backupStreamUrl": "https://munksonuss.sbs/f596f98r-6977",
     "backupStreamUrl2": null
   },
   {
@@ -4818,7 +4819,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/a80q8j3i-2187",
+    "backupStreamUrl": "https://munksonuss.sbs/a80q8j3i-2187",
     "backupStreamUrl2": null
   },
   {
@@ -4836,7 +4837,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/0bydvmgs-4755",
+    "backupStreamUrl": "https://munksonuss.sbs/0bydvmgs-4755",
     "backupStreamUrl2": null
   },
   {
@@ -4854,7 +4855,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/n58ajgfx-472",
+    "backupStreamUrl": "https://munksonuss.sbs/n58ajgfx-472",
     "backupStreamUrl2": null
   },
   {
@@ -4917,7 +4918,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/kzd3hrqz-4314",
+    "backupStreamUrl": "https://munksonuss.sbs/kzd3hrqz-4314",
     "backupStreamUrl2": null
   },
   {
@@ -5124,7 +5125,7 @@
     "country": "DE",
     "category": "Germany",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/9bn5lr9r-5959",
+    "backupStreamUrl": "https://munksonuss.sbs/9bn5lr9r-5959",
     "backupStreamUrl2": null
   },
   {
@@ -5232,7 +5233,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/yfxb31me-8913",
+    "backupStreamUrl": "https://munksonuss.sbs/yfxb31me-8913",
     "backupStreamUrl2": null
   },
   {
@@ -5448,7 +5449,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/e0lyrkhr-1002",
+    "backupStreamUrl": "https://munksonuss.sbs/e0lyrkhr-1002",
     "backupStreamUrl2": null
   },
   {
@@ -5457,7 +5458,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/it7aytqh-1540",
+    "backupStreamUrl": "https://munksonuss.sbs/it7aytqh-1540",
     "backupStreamUrl2": null
   },
   {
@@ -5466,7 +5467,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/bjarzxf9-1713",
+    "backupStreamUrl": "https://munksonuss.sbs/bjarzxf9-1713",
     "backupStreamUrl2": null
   },
   {
@@ -5475,7 +5476,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/3u2rfhmp-8468",
+    "backupStreamUrl": "https://munksonuss.sbs/3u2rfhmp-8468",
     "backupStreamUrl2": null
   },
   {
@@ -5511,7 +5512,7 @@
     "country": "INT",
     "category": "Canada",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/ieodbgj5-4982",
+    "backupStreamUrl": "https://munksonuss.sbs/ieodbgj5-4982",
     "backupStreamUrl2": null
   },
   {
@@ -5790,7 +5791,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/yfsb3z4h-6180",
+    "backupStreamUrl": "https://munksonuss.sbs/yfsb3z4h-6180",
     "backupStreamUrl2": null
   },
   {
@@ -5808,7 +5809,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/80nrh660-13",
+    "backupStreamUrl": "https://munksonuss.sbs/80nrh660-13",
     "backupStreamUrl2": null
   },
   {
@@ -5916,7 +5917,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/izgv9di1-4429",
+    "backupStreamUrl": "https://munksonuss.sbs/izgv9di1-4429",
     "backupStreamUrl2": null
   },
   {
@@ -5943,7 +5944,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/nloc37sc-2693",
+    "backupStreamUrl": "https://munksonuss.sbs/nloc37sc-2693",
     "backupStreamUrl2": null
   },
   {
@@ -6105,7 +6106,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/spd8gpoh-6586",
+    "backupStreamUrl": "https://munksonuss.sbs/spd8gpoh-6586",
     "backupStreamUrl2": null
   },
   {
@@ -6510,7 +6511,7 @@
     "country": "PL",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/vz0b8dai-3533",
+    "backupStreamUrl": "https://munksonuss.sbs/vz0b8dai-3533",
     "backupStreamUrl2": null
   },
   {
@@ -6519,7 +6520,7 @@
     "country": "PL",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/pi5dqsjd-8964",
+    "backupStreamUrl": "https://munksonuss.sbs/pi5dqsjd-8964",
     "backupStreamUrl2": null
   },
   {
@@ -6528,7 +6529,7 @@
     "country": "PL",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/njs5pc6k-5347",
+    "backupStreamUrl": "https://munksonuss.sbs/njs5pc6k-5347",
     "backupStreamUrl2": null
   },
   {
@@ -6537,7 +6538,7 @@
     "country": "PL",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/r1ehwgde-9139",
+    "backupStreamUrl": "https://munksonuss.sbs/r1ehwgde-9139",
     "backupStreamUrl2": null
   },
   {
@@ -6546,7 +6547,7 @@
     "country": "PL",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/mkr6nvqt-4662",
+    "backupStreamUrl": "https://munksonuss.sbs/mkr6nvqt-4662",
     "backupStreamUrl2": null
   },
   {
@@ -6555,7 +6556,7 @@
     "country": "IE",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/w3g66pt8-4833",
+    "backupStreamUrl": "https://munksonuss.sbs/w3g66pt8-4833",
     "backupStreamUrl2": null
   },
   {
@@ -6564,7 +6565,7 @@
     "country": "IE",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/xneh5qi7-3730",
+    "backupStreamUrl": "https://munksonuss.sbs/xneh5qi7-3730",
     "backupStreamUrl2": null
   },
   {
@@ -6573,7 +6574,7 @@
     "country": "ES",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/1gv2rhxc-4292",
+    "backupStreamUrl": "https://munksonuss.sbs/1gv2rhxc-4292",
     "backupStreamUrl2": null
   },
   {
@@ -6582,7 +6583,7 @@
     "country": "ES",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/wtnngz3p-4867",
+    "backupStreamUrl": "https://munksonuss.sbs/wtnngz3p-4867",
     "backupStreamUrl2": null
   },
   {
@@ -6591,7 +6592,7 @@
     "country": "DE",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/bsudwrf4-653",
+    "backupStreamUrl": "https://munksonuss.sbs/bsudwrf4-653",
     "backupStreamUrl2": null
   },
   {
@@ -6600,7 +6601,7 @@
     "country": "US",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/c2g6ggzm-2981",
+    "backupStreamUrl": "https://munksonuss.sbs/c2g6ggzm-2981",
     "backupStreamUrl2": null
   },
   {
@@ -6609,7 +6610,7 @@
     "country": "US",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://shoewiki.click/sv7a4sfc-9210",
+    "backupStreamUrl": "https://munksonuss.sbs/sv7a4sfc-9210",
     "backupStreamUrl2": null
   }
 ]
