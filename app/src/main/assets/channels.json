@@ -23,7 +23,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://munksonuss.sbs/3zhczzbl-9086",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/3zhczzbl-9086",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=49075"
   },
   {
@@ -32,7 +32,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://munksonuss.sbs/pw0y0gzx-7614",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/pw0y0gzx-7614",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=49076"
   },
   {
@@ -50,7 +50,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://munksonuss.sbs/boc7cv4y-6161",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/boc7cv4y-6161",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=49078"
   },
   {
@@ -68,7 +68,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://munksonuss.sbs/oqq5c86g-7521",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/oqq5c86g-7521",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=43633"
   },
   {
@@ -77,7 +77,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://munksonuss.sbs/6dw9r22a-7192",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/6dw9r22a-7192",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=43634"
   },
   {
@@ -86,7 +86,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://munksonuss.sbs/dbo09jwh-5404",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/dbo09jwh-5404",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=43635"
   },
   {
@@ -95,7 +95,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://munksonuss.sbs/t218wwwk-3361",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/t218wwwk-3361",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=43636"
   },
   {
@@ -104,7 +104,7 @@
     "country": "PT",
     "category": "Desporto",
     "isPt": true,
-    "backupStreamUrl": "https://munksonuss.sbs/twg31g84-6394",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/twg31g84-6394",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=43631"
   },
   {
@@ -132,7 +132,7 @@
     "category": "Generalistas",
     "isPt": true,
     "backupStreamUrl": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/CNN_Portugal.m3u8",
-    "backupStreamUrl2": "https://video-auth1.iol.pt/live_cnn/live_cnn/edge_servers/cnn-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvOC8yMDI2IDQ6ODoyNCBQTSZoYXNoX3ZhbHVlPWN0aDZuaFpKdlRBOXhjZjJnTnpsb0E9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD03NjQ3NmYwMS1iMDczLTQyOTgtYjg5MS1iZDRhYjUyNDYwOTI="
+    "backupStreamUrl2": "https://video-auth1.iol.pt/live_cnn/live_cnn/edge_servers/cnn-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvOC8yMDI2IDEwOjY6MjkgUE0maGFzaF92YWx1ZT14d3RzVDgxak1KZjFMaVI3ODNBMENnPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9NGQ0OGRiMzItMTMzMy00MWE3LWJjNTgtMWJlZDQ0MmIwZWQ2"
   },
   {
     "id": "porto-canal-pt",
@@ -195,7 +195,7 @@
     "category": "Generalistas",
     "isPt": true,
     "backupStreamUrl": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI.m3u8",
-    "backupStreamUrl2": "https://video-auth5.iol.pt/live_tvi/live_tvi/edge_servers/tvi-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvOC8yMDI2IDQ6ODoyNCBQTSZoYXNoX3ZhbHVlPWN0aDZuaFpKdlRBOXhjZjJnTnpsb0E9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD03NjQ3NmYwMS1iMDczLTQyOTgtYjg5MS1iZDRhYjUyNDYwOTI="
+    "backupStreamUrl2": "https://video-auth5.iol.pt/live_tvi/live_tvi/edge_servers/tvi-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvOC8yMDI2IDEwOjY6MjkgUE0maGFzaF92YWx1ZT14d3RzVDgxak1KZjFMaVI3ODNBMENnPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9NGQ0OGRiMzItMTMzMy00MWE3LWJjNTgtMWJlZDQ0MmIwZWQ2"
   },
   {
     "id": "717",
@@ -220,9 +220,9 @@
     "id": "syfy-pt",
     "name": "Syfy",
     "country": "PT",
-    "category": "Em Manutenção",
+    "category": "Filmes & Séries",
     "isPt": true,
-    "backupStreamUrl": "https://munksonuss.sbs/eymmdvm3-8294",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/eymmdvm3-8294",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=33092",
     "originalCategory": "Filmes & Séries"
   },
@@ -580,7 +580,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/yebuybr2-6867",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/yebuybr2-6867",
     "backupStreamUrl2": null
   },
   {
@@ -589,7 +589,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/ywroxe20-1715",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/ywroxe20-1715",
     "backupStreamUrl2": null
   },
   {
@@ -922,7 +922,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/riwrf6tw-8417",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/riwrf6tw-8417",
     "backupStreamUrl2": null
   },
   {
@@ -1219,7 +1219,7 @@
     "country": "FR",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/jr4cynbo-9272",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/jr4cynbo-9272",
     "backupStreamUrl2": null
   },
   {
@@ -1246,7 +1246,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/b3sfc94n-2399",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/b3sfc94n-2399",
     "backupStreamUrl2": null
   },
   {
@@ -1354,7 +1354,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/vu4x7su7-8393",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/vu4x7su7-8393",
     "backupStreamUrl2": null
   },
   {
@@ -1552,7 +1552,7 @@
     "country": "DE",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/3dk8rxui-6212",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/3dk8rxui-6212",
     "backupStreamUrl2": null
   },
   {
@@ -1561,7 +1561,7 @@
     "country": "ES",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/sq26inyf-2660",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/sq26inyf-2660",
     "backupStreamUrl2": null
   },
   {
@@ -1579,7 +1579,7 @@
     "country": "ES",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/0o3vlabk-4088",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/0o3vlabk-4088",
     "backupStreamUrl2": null
   },
   {
@@ -1786,7 +1786,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/yzfyc1yw-8273",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/yzfyc1yw-8273",
     "backupStreamUrl2": null
   },
   {
@@ -1813,7 +1813,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/x5g9w1kl-7694",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/x5g9w1kl-7694",
     "backupStreamUrl2": null
   },
   {
@@ -1831,7 +1831,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/6czz80kp-1933",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/6czz80kp-1933",
     "backupStreamUrl2": null
   },
   {
@@ -1930,7 +1930,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/6trsant7-1421",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/6trsant7-1421",
     "backupStreamUrl2": null
   },
   {
@@ -1966,7 +1966,7 @@
     "country": "US",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/o9bl8cai-7223",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/o9bl8cai-7223",
     "backupStreamUrl2": null
   },
   {
@@ -2029,7 +2029,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/mftslez4-3364",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/mftslez4-3364",
     "backupStreamUrl2": null
   },
   {
@@ -2533,7 +2533,7 @@
     "country": "US",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/p5562bwm-3285",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/p5562bwm-3285",
     "backupStreamUrl2": null
   },
   {
@@ -2569,7 +2569,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/cex5ctvv-7743",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/cex5ctvv-7743",
     "backupStreamUrl2": null
   },
   {
@@ -2731,7 +2731,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/okj3w6e7-7294",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/okj3w6e7-7294",
     "backupStreamUrl2": null
   },
   {
@@ -3289,7 +3289,7 @@
     "country": "ES",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/vowrwhdn-2491",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/vowrwhdn-2491",
     "backupStreamUrl2": null
   },
   {
@@ -3298,7 +3298,7 @@
     "country": "ES",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/b6a3cjbx-9022",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/b6a3cjbx-9022",
     "backupStreamUrl2": null
   },
   {
@@ -3334,7 +3334,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/soipf80d-8441",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/soipf80d-8441",
     "backupStreamUrl2": null
   },
   {
@@ -3361,7 +3361,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/03uxmg2p-8674",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/03uxmg2p-8674",
     "backupStreamUrl2": null
   },
   {
@@ -3424,7 +3424,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/a40czx8e-4022",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/a40czx8e-4022",
     "backupStreamUrl2": null
   },
   {
@@ -3505,7 +3505,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/yrqvb007-1124",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/yrqvb007-1124",
     "backupStreamUrl2": null
   },
   {
@@ -4576,7 +4576,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/8num3afh-8204",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/8num3afh-8204",
     "backupStreamUrl2": null
   },
   {
@@ -4585,7 +4585,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/sl9un97j-4474",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/sl9un97j-4474",
     "backupStreamUrl2": null
   },
   {
@@ -4603,7 +4603,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/ldfbs8gf-7885",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/ldfbs8gf-7885",
     "backupStreamUrl2": null
   },
   {
@@ -4612,7 +4612,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/h0ryosf9-1736",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/h0ryosf9-1736",
     "backupStreamUrl2": null
   },
   {
@@ -4621,7 +4621,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/32f9u4no-5828",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/32f9u4no-5828",
     "backupStreamUrl2": null
   },
   {
@@ -4630,7 +4630,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/wghuk9nx-1967",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/wghuk9nx-1967",
     "backupStreamUrl2": null
   },
   {
@@ -4639,7 +4639,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/dohvga1l-2284",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/dohvga1l-2284",
     "backupStreamUrl2": null
   },
   {
@@ -4648,7 +4648,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/z6r4qhiz-9938",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/z6r4qhiz-9938",
     "backupStreamUrl2": null
   },
   {
@@ -4657,7 +4657,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/kb1ngcei-9972",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/kb1ngcei-9972",
     "backupStreamUrl2": null
   },
   {
@@ -4693,7 +4693,7 @@
     "country": "IT",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/1k3ckb2m-8796",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/1k3ckb2m-8796",
     "backupStreamUrl2": null
   },
   {
@@ -4702,7 +4702,7 @@
     "country": "IT",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/f596f98r-6977",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/f596f98r-6977",
     "backupStreamUrl2": null
   },
   {
@@ -4711,7 +4711,7 @@
     "country": "IT",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/pqd6qx47-8073",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/pqd6qx47-8073",
     "backupStreamUrl2": null
   },
   {
@@ -4738,7 +4738,7 @@
     "country": "INT",
     "category": "New Zealand",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/b6ca3188-8449",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/b6ca3188-8449",
     "backupStreamUrl2": null
   },
   {
@@ -4765,7 +4765,7 @@
     "country": "IT",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/pqd6qx47-8073",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/pqd6qx47-8073",
     "backupStreamUrl2": null
   },
   {
@@ -4801,7 +4801,7 @@
     "country": "DE",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/f596f98r-6977",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/f596f98r-6977",
     "backupStreamUrl2": null
   },
   {
@@ -4810,7 +4810,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/f596f98r-6977",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/f596f98r-6977",
     "backupStreamUrl2": null
   },
   {
@@ -4819,7 +4819,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/a80q8j3i-2187",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/a80q8j3i-2187",
     "backupStreamUrl2": null
   },
   {
@@ -4837,7 +4837,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/0bydvmgs-4755",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/0bydvmgs-4755",
     "backupStreamUrl2": null
   },
   {
@@ -4918,7 +4918,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/kzd3hrqz-4314",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/kzd3hrqz-4314",
     "backupStreamUrl2": null
   },
   {
@@ -5125,7 +5125,7 @@
     "country": "DE",
     "category": "Germany",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/9bn5lr9r-5959",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/9bn5lr9r-5959",
     "backupStreamUrl2": null
   },
   {
@@ -5233,7 +5233,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/yfxb31me-8913",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/yfxb31me-8913",
     "backupStreamUrl2": null
   },
   {
@@ -5449,7 +5449,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/e0lyrkhr-1002",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/e0lyrkhr-1002",
     "backupStreamUrl2": null
   },
   {
@@ -5458,7 +5458,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/it7aytqh-1540",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/it7aytqh-1540",
     "backupStreamUrl2": null
   },
   {
@@ -5467,7 +5467,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/bjarzxf9-1713",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/bjarzxf9-1713",
     "backupStreamUrl2": null
   },
   {
@@ -5476,7 +5476,7 @@
     "country": "UK",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/3u2rfhmp-8468",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/3u2rfhmp-8468",
     "backupStreamUrl2": null
   },
   {
@@ -5512,7 +5512,7 @@
     "country": "INT",
     "category": "Canada",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/ieodbgj5-4982",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/ieodbgj5-4982",
     "backupStreamUrl2": null
   },
   {
@@ -5791,7 +5791,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/yfsb3z4h-6180",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/yfsb3z4h-6180",
     "backupStreamUrl2": null
   },
   {
@@ -5917,7 +5917,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/izgv9di1-4429",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/izgv9di1-4429",
     "backupStreamUrl2": null
   },
   {
@@ -5944,7 +5944,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/nloc37sc-2693",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/nloc37sc-2693",
     "backupStreamUrl2": null
   },
   {
@@ -6106,7 +6106,7 @@
     "country": "US",
     "category": "United States",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/spd8gpoh-6586",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/spd8gpoh-6586",
     "backupStreamUrl2": null
   },
   {
@@ -6511,7 +6511,7 @@
     "country": "PL",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/vz0b8dai-3533",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/vz0b8dai-3533",
     "backupStreamUrl2": null
   },
   {
@@ -6520,7 +6520,7 @@
     "country": "PL",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/pi5dqsjd-8964",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/pi5dqsjd-8964",
     "backupStreamUrl2": null
   },
   {
@@ -6529,7 +6529,7 @@
     "country": "PL",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/njs5pc6k-5347",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/njs5pc6k-5347",
     "backupStreamUrl2": null
   },
   {
@@ -6538,7 +6538,7 @@
     "country": "PL",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/r1ehwgde-9139",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/r1ehwgde-9139",
     "backupStreamUrl2": null
   },
   {
@@ -6547,7 +6547,7 @@
     "country": "PL",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/mkr6nvqt-4662",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/mkr6nvqt-4662",
     "backupStreamUrl2": null
   },
   {
@@ -6556,7 +6556,7 @@
     "country": "IE",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/w3g66pt8-4833",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/w3g66pt8-4833",
     "backupStreamUrl2": null
   },
   {
@@ -6565,7 +6565,7 @@
     "country": "IE",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/xneh5qi7-3730",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/xneh5qi7-3730",
     "backupStreamUrl2": null
   },
   {
@@ -6574,7 +6574,7 @@
     "country": "ES",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/1gv2rhxc-4292",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/1gv2rhxc-4292",
     "backupStreamUrl2": null
   },
   {
@@ -6583,7 +6583,7 @@
     "country": "ES",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/wtnngz3p-4867",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/wtnngz3p-4867",
     "backupStreamUrl2": null
   },
   {
@@ -6601,7 +6601,7 @@
     "country": "US",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/c2g6ggzm-2981",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/c2g6ggzm-2981",
     "backupStreamUrl2": null
   },
   {
@@ -6610,7 +6610,7 @@
     "country": "US",
     "category": "Desporto",
     "isPt": false,
-    "backupStreamUrl": "https://munksonuss.sbs/sv7a4sfc-9210",
+    "backupStreamUrl": "https://prodigyliquise.ddns.net/sv7a4sfc-9210",
     "backupStreamUrl2": null
   }
 ]
