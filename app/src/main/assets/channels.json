@@ -132,7 +132,7 @@
     "category": "Generalistas",
     "isPt": true,
     "backupStreamUrl": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/CNN_Portugal.m3u8",
-    "backupStreamUrl2": "https://video-auth1.iol.pt/live_cnn/live_cnn/edge_servers/cnn-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTQvMjAyNiA5Ojg6NDYgUE0maGFzaF92YWx1ZT1tdUhKWXBJeDRkMjNvd0NKNWRTaTRRPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9ZmUyYTQyODYtMGVjMi00NDY2LWIyN2MtMzA1ODk3NTVjYmYx"
+    "backupStreamUrl2": "https://video-auth1.iol.pt/live_cnn/live_cnn/edge_servers/cnn-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTUvMjAyNiA4OjExOjQ0IEFNJmhhc2hfdmFsdWU9TldTcmF5dDlwN1V5eVFjaUdINHdWdz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTE5ZDJkNzhkLWMzYWMtNGY5MS1hYjM2LTM3YjFkYjljODhiNQ=="
   },
   {
     "id": "porto-canal-pt",
@@ -195,7 +195,7 @@
     "category": "Generalistas",
     "isPt": true,
     "backupStreamUrl": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI.m3u8",
-    "backupStreamUrl2": "https://video-auth1.iol.pt/live_tvi/live_tvi/edge_servers/tvi-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTQvMjAyNiA5Ojg6NDYgUE0maGFzaF92YWx1ZT1tdUhKWXBJeDRkMjNvd0NKNWRTaTRRPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9ZmUyYTQyODYtMGVjMi00NDY2LWIyN2MtMzA1ODk3NTVjYmYx"
+    "backupStreamUrl2": "https://video-auth1.iol.pt/live_tvi/live_tvi/edge_servers/tvi-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTUvMjAyNiA4OjExOjQ0IEFNJmhhc2hfdmFsdWU9TldTcmF5dDlwN1V5eVFjaUdINHdWdz09JnZhbGlkbWludXRlcz0xNDQwJmlkPTE5ZDJkNzhkLWMzYWMtNGY5MS1hYjM2LTM3YjFkYjljODhiNQ=="
   },
   {
     "id": "717",
