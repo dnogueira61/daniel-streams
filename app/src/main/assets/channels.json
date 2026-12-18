@@ -132,7 +132,7 @@
     "category": "Generalistas",
     "isPt": true,
     "backupStreamUrl": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/CNN_Portugal.m3u8",
-    "backupStreamUrl2": "https://video-auth1.iol.pt/live_cnn/live_cnn/edge_servers/cnn-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTgvMjAyNiAxMDo2OjEzIEFNJmhhc2hfdmFsdWU9NnhVMEZRYVJjd0E5YkZXbjY4cndjZz09JnZhbGlkbWludXRlcz0xNDQwJmlkPWRmNjM0YjQ1LWJmMTEtNDA3Yi04ZWY5LWUzMTlkYjFhZGEzYQ=="
+    "backupStreamUrl2": "https://video-auth1.iol.pt/live_cnn/live_cnn/edge_servers/cnn-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTgvMjAyNiA0OjY6NTggUE0maGFzaF92YWx1ZT1nT1dzaFBLMUtTaUliZ3Fic1F4NDB3PT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9NmU1ZjdjZmYtOWZhMi00ZDlkLTgxZGEtYzIwMzY1YTZjMGRm"
   },
   {
     "id": "porto-canal-pt",
@@ -195,7 +195,7 @@
     "category": "Generalistas",
     "isPt": true,
     "backupStreamUrl": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI.m3u8",
-    "backupStreamUrl2": "https://video-auth1.iol.pt/live_tvi/live_tvi/edge_servers/tvi-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTgvMjAyNiAxMDo2OjEzIEFNJmhhc2hfdmFsdWU9NnhVMEZRYVJjd0E5YkZXbjY4cndjZz09JnZhbGlkbWludXRlcz0xNDQwJmlkPWRmNjM0YjQ1LWJmMTEtNDA3Yi04ZWY5LWUzMTlkYjFhZGEzYQ=="
+    "backupStreamUrl2": "https://video-auth1.iol.pt/live_tvi/live_tvi/edge_servers/tvi-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTgvMjAyNiA0OjY6NTggUE0maGFzaF92YWx1ZT1nT1dzaFBLMUtTaUliZ3Fic1F4NDB3PT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9NmU1ZjdjZmYtOWZhMi00ZDlkLTgxZGEtYzIwMzY1YTZjMGRm"
   },
   {
     "id": "717",
@@ -207,16 +207,6 @@
     "backupStreamUrl2": null
   },
   {
-    "id": "artv-pt",
-    "name": "ARTV",
-    "country": "PT",
-    "category": "Generalistas",
-    "isPt": true,
-    "backupStreamUrl": "https://playout175.livextend.cloud/livenlin4/_definst_/2liveartvpub2/playlist.m3u8",
-    "backupStreamUrl2": null,
-    "originalCategory": "Generalistas"
-  },
-  {
     "id": "syfy-pt",
     "name": "Syfy",
     "country": "PT",
@@ -225,6 +215,16 @@
     "backupStreamUrl": "https://prodigyliquise.ddns.net/eymmdvm3-8294",
     "backupStreamUrl2": "https://epicsports-tv.com/eu.html?id=33092",
     "originalCategory": "Filmes & Séries"
+  },
+  {
+    "id": "artv-pt",
+    "name": "ARTV",
+    "country": "PT",
+    "category": "Em Manutenção",
+    "isPt": true,
+    "backupStreamUrl": "https://playout175.livextend.cloud/livenlin4/_definst_/2liveartvpub2/playlist.m3u8",
+    "backupStreamUrl2": null,
+    "originalCategory": "Generalistas"
   },
   {
     "id": "abola-pt",
